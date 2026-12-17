@@ -1,6 +1,6 @@
-# LiveLogic — Face Recognition Attendance & Interview Verification
+# Attendance System — Face Recognition Attendance & Interview Verification
 
-An end-to-end computer-vision project in a single Jupyter notebook. LiveLogic registers users, trains an **LBPH (Local Binary Patterns Histograms) face recognizer**, verifies identity with a **live blink check**, and records attendance to a CSV file.
+An end-to-end computer-vision project in a single Jupyter notebook. The Attendance System registers users, trains an **LBPH (Local Binary Patterns Histograms) face recognizer**, verifies identity with a **live blink check**, and records attendance to a CSV file.
 
 > **Why a blink check?** A static photograph or phone screen can fool face matching. Requiring closed eyes for a couple of consecutive frames adds a simple liveness signal before marking someone present.
 
@@ -23,7 +23,7 @@ An end-to-end computer-vision project in a single Jupyter notebook. LiveLogic re
 
 ```text
 .
-├── LiveLogic_Project.ipynb      # Main notebook (run top to bottom)
+├── Attendance_System_Project.ipynb  # Main notebook (run top to bottom)
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
@@ -71,7 +71,7 @@ pip install --upgrade pip
 pip install -r requirements.txt
 
 # 4. Launch Jupyter from the project root
-jupyter notebook LiveLogic_Project.ipynb
+jupyter notebook Attendance_System_Project.ipynb
 ```
 
 > **Important:** always start Jupyter from the repository root. The notebook resolves `dataset/`, `trainer/`, `attendance.csv`, and `student_profiles.json` relative to the current working directory.

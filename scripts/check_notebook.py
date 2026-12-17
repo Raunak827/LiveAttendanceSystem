@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NOTEBOOK = ROOT / "LiveLogic_Project.ipynb"
+NOTEBOOK = ROOT / "Attendance_System_Project.ipynb"
 
 
 def main() -> int:

@@ -1,4 +1,4 @@
-# Core dependencies for LiveLogic
+# Core dependencies for Attendance System
 # NOTE: opencv-contrib-python (not opencv-python) is required for cv2.face / LBPH.
 opencv-contrib-python>=4.8.0,<5.0.0
 numpy>=1.24.0,<3.0.0

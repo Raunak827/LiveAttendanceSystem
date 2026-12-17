@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for considering a contribution to LiveLogic!
+Thanks for considering a contribution to Attendance System!
 
 ## Getting started
 
@@ -14,14 +14,14 @@ Thanks for considering a contribution to LiveLogic!
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
-3. Make your changes in `LiveLogic_Project.ipynb` (or supporting files).
+3. Make your changes in `Attendance_System_Project.ipynb` (or supporting files).
 4. Validate the notebook before committing:
    ```bash
    python scripts/check_notebook.py
    ```
 5. Clear notebook outputs before committing so no personal face images or local paths are published:
    ```bash
-   jupyter nbconvert --clear-output --inplace LiveLogic_Project.ipynb
+   jupyter nbconvert --clear-output --inplace Attendance_System_Project.ipynb
    ```
 6. Commit with a clear message and open a pull request.
 
