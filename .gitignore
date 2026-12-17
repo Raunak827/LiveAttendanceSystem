@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.ipynb_checkpoints
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Runtime / personal data (biometric & generated) ---
+dataset/*
+!dataset/.gitkeep
+test_dataset/*
+!test_dataset/.gitkeep
+trainer/*
+!trainer/.gitkeep
+attendance.csv
+student_profiles.json
+
+# --- Misc ---
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
